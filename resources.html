@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Resources | Datre ORC Knowledge Hub</title>
+    <link rel="icon" href="assets/images/datre-logo.jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Datre Renewable Energy home">
+        <img src="assets/images/datre-logo.jpeg" alt="Datre Renewable Energy logo" />
+        <span><strong>Datre</strong><small>Renewable Energy</small></span>
+      </a>
+      <div class="header-contact" aria-label="Datre contact details">
+        <a href="tel:+919650104911">+91 96501 04911</a>
+        <span>Free heat assessment</span>
+      </div>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="company.html">About Us</a>
+        <a href="technology.html">Technology</a>
+        <a href="products.html">Products</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="services.html">Services</a>
+        <a href="references.html">References</a>
+        <a class="active" href="resources.html">Resources</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero resources-hero">
+        <div>
+          <p class="breadcrumb"><a href="index.html">Home</a> / Resources</p>
+          <p class="eyebrow">Resources</p>
+          <h1>Help buyers learn before they call.</h1>
+          <p>
+            Resources should support SEO and sales: plain-language ORC education, industry guides,
+            downloadable checklists, ROI tools, and subsidy explainers.
+          </p>
+        </div>
+      </section>
+
+      <section class="section resource-hub">
+        <article id="orc-guide"><span>Article</span><h2>What Is ORC and Why Should Indian Industries Care?</h2><p>A plain-language guide for plant owners, energy managers, and procurement teams.</p></article>
+        <article><span>Article</span><h2>ORC vs Steam Rankine Cycle</h2><p>Explain where ORC is more practical for low and medium-grade heat sources.</p></article>
+        <article><span>Article</span><h2>The Real Cost Of Imported ORC Turbines</h2><p>Position Datre's domestic engineering without using unverified public claims.</p></article>
+        <article id="checklist"><span>Download</span><h2>Waste Heat Assessment Checklist</h2><p>A gated PDF that helps plant teams prepare heat source details before contacting Datre.</p></article>
+        <article><span>Download</span><h2>Product Datasheet</h2><p>Technical specifications for 10 kW, 50 kW, 500 kW, and custom ORC systems.</p></article>
+        <article><span>Guide</span><h2>MNRE Subsidy And Carbon Credit Explainer</h2><p>Publish after subsidy eligibility and carbon-credit wording is legally and commercially verified.</p></article>
+      </section>
+
+      <section class="section calculator-section standalone" id="calculator">
+        <div class="calculator-layout">
+          <div>
+            <p class="section-kicker">ROI Calculator</p>
+            <h2>Indicative waste heat recovery estimate.</h2>
+            <p>
+              This calculator is useful for lead generation, but final numbers should always be
+              validated by Datre's engineering team after a site heat assessment.
+            </p>
+          </div>
+          <form class="calculator" id="roi-calculator">
+            <label>Industry<select id="industry"><option>Textile / Dyeing</option><option>Cement</option><option>Steel / Metal</option><option>Chemical / Pharma</option><option>Food Processing</option></select></label>
+            <label>Recommended Capacity<select id="capacity"><option value="10">10 kW</option><option value="50" selected>50 kW</option><option value="500">500 kW</option></select></label>
+            <label>Heat Source Temperature<input id="temperature" type="number" min="70" max="400" step="5" value="150" /></label>
+            <label>Operating Hours / Day<input id="hours" type="range" min="8" max="24" step="1" value="20" /><span class="range-value"><strong id="hours-value">20</strong> hours</span></label>
+            <label>Electricity Cost (&#8377; / kWh)<input id="tariff" type="number" min="4" max="20" step="0.5" value="8" /></label>
+            <label>Expected Utilization<input id="utilization" type="range" min="40" max="95" step="5" value="75" /><span class="range-value"><strong id="utilization-value">75</strong>%</span></label>
+            <div class="calculator-result" aria-live="polite">
+              <div><span>Annual Generation</span><strong id="annual-generation">0 kWh</strong></div>
+              <div><span>Annual Savings</span><strong id="annual-savings">&#8377;0</strong></div>
+              <div><span>Estimated Payback</span><strong id="estimated-payback">0 years</strong></div>
+              <div><span>After Subsidy Cost</span><strong id="after-subsidy">&#8377;0</strong></div>
+              <div><span>CO2 Offset</span><strong id="co2-offset">0 t/year</strong></div>
+              <div><span>Suggested System</span><strong id="suggested-system">50 kW ORC</strong></div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section research-section">
+        <div class="section-heading-row">
+          <div>
+            <p class="section-kicker">Research References</p>
+            <h2>Useful ORC and waste heat sources to support SEO articles.</h2>
+          </div>
+        </div>
+        <div class="research-source-grid">
+          <a href="https://www.energy.gov/eere/iedo/waste-heat-recovery-basics" target="_blank" rel="noreferrer">
+            <strong>U.S. Department of Energy</strong>
+            <span>Waste heat recovery basics and industrial loss opportunity.</span>
+          </a>
+          <a href="https://chp.ecatalog.ornl.gov/benefits/orc-benefits" target="_blank" rel="noreferrer">
+            <strong>DOE CHP eCatalog</strong>
+            <span>ORC benefits for low-temperature waste heat streams.</span>
+          </a>
+          <a href="https://www.turboden.com/products/2463/orc-system" target="_blank" rel="noreferrer">
+            <strong>Turboden ORC System</strong>
+            <span>Reference structure for ORC product, applications, and credibility.</span>
+          </a>
+          <a href="https://www.siemens-energy.com/us/en/home/products-services/solutions-usecase/organic-rankine-cycle.html" target="_blank" rel="noreferrer">
+            <strong>Siemens Energy ORC</strong>
+            <span>Plain-language explanation of low and medium-temperature heat conversion.</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><img src="assets/images/datre-logo.jpeg" alt="Datre logo" /><p>Recover Heat. Renew Power.</p></div>
+      <nav aria-label="Footer navigation"><a href="technology.html">Technology</a><a href="products.html">Products</a><a href="solutions.html">Solutions</a><a href="contact.html">Contact</a></nav>
+      <p class="footer-trust">Resources can become a long-term SEO and lead capture channel.</p>
+      <small>© 2026 Datre Renewable Energy Pvt. Ltd.</small>
+    </footer>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
